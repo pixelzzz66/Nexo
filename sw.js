@@ -1,4 +1,4 @@
-const CACHE_NAME = "nexo-pwa-v19";
+const CACHE_NAME = "nexo-pwa-v20";
 const APP_FILES = [
   "./",
   "./index.html",
@@ -8,7 +8,12 @@ const APP_FILES = [
   "./icon.svg",
   "./sobre.html",
   "./privacidade.html",
-  "./termos.html"
+  "./termos.html",
+  "./como-jogar.html",
+  "./estrategias.html",
+  "./diagrama-de-venn.html",
+  "./para-professores.html",
+  "./contato.html"
 ];
 
 self.addEventListener("install", event => {

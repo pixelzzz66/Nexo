@@ -71,6 +71,22 @@ nexo/
 
 ├── sitemap.xml # Mapa do site
 
+├── como-jogar.html # Guia completo
+
+├── estrategias.html # Dicas e pegadinhas
+
+├── diagrama-de-venn.html # Conteúdo educativo
+
+├── para-professores.html # Guia para uso em aula
+
+├── contato.html # Contato
+
+├── desafios/ # Arquivo de desafios diários (gerado)
+
+├── ferramentas/gerar-desafios.mjs # Gera desafios/ e sitemap.xml
+
+├── .github/workflows/desafios.yml # Publica o desafio de ontem todo dia
+
 ├── sobre.html # Sobre o projeto
 
 ├── privacidade.html # Política de Privacidade
@@ -88,3 +104,18 @@ O jogo é 100% estático. **Abrir o `index.html` com duplo clique** já permite 
 ```bash
 # Na raiz do repositório
 python -m http.server 8000
+
+
+## Arquivo de desafios diários
+
+A pasta `desafios/` tem uma página por dia com o desafio diário resolvido e explicado. Ela é gerada por `ferramentas/gerar-desafios.mjs`, que usa a própria lógica do `script.js` (mesmo banco de palavras e mesma semente), então a página bate com o que o jogo mostrou naquele dia.
+
+```bash
+node ferramentas/gerar-desafios.mjs           # gera até ontem (horário de Brasília)
+node ferramentas/gerar-desafios.mjs --refazer # reescreve todas as páginas
+```
+
+- O desafio de **hoje** nunca é publicado; só o de ontem para trás.
+- Páginas já publicadas não são reescritas (a não ser com `--refazer`), para continuarem iguais mesmo se o banco de palavras mudar.
+- O domínio usado nos links e no `sitemap.xml` vem do arquivo `CNAME`. Ao trocar de domínio, edite o `CNAME` e rode o gerador com `--refazer`.
+- A GitHub Action `.github/workflows/desafios.yml` roda todo dia às 00:15 (Brasília) e publica o desafio do dia anterior automaticamente.

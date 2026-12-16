@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#1a1a1a">
+  <title>Como jogar NEXO: regras, modos e pontuação · NEXO</title>
+  <meta name="description" content="Guia completo do NEXO: como funcionam as regras e as quatro regiões do diagrama de Venn, os modos clássico, diário e hardcore, vidas, dicas e pontuação.">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Como jogar NEXO: regras, modos e pontuação">
+  <meta property="og:description" content="Guia completo do NEXO, o jogo de lógica com palavras e diagramas de Venn.">
+  <meta property="og:locale" content="pt_BR">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8555209678433654" crossorigin="anonymous"></script>
+</head>
+<body>
+  <main class="pagina-estatica">
+    <nav class="trilha" aria-label="Navegação"><a href="index.html">Jogar NEXO</a> · <a href="desafios/">Desafios anteriores</a> · <a href="estrategias.html">Estratégias</a></nav>
+    <h1>Como jogar NEXO</h1>
+    <p class="atualizado">Guia completo · leitura de 5 minutos</p>
+
+    <p>O NEXO é um jogo de raciocínio lógico em que você organiza palavras dentro de um <strong>diagrama de Venn</strong>. A cada fase, o jogo sorteia duas regras, como “Animal” e “Voa”, e mostra um banco de palavras. Sua tarefa é colocar cada palavra na região certa do diagrama, de acordo com as regras que ela cumpre.</p>
+    <p>Não é preciso decorar nada nem ter conhecimento especializado: as palavras são do dia a dia. O desafio está em pensar com cuidado no que cada regra realmente pede.</p>
+
+    <h2>As quatro regiões do diagrama</h2>
+    <p>Com duas regras, toda palavra se encaixa em exatamente uma destas quatro situações:</p>
+    <table>
+      <thead><tr><th>Região</th><th>Quando usar</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Só A</strong> (círculo vermelho)</td><td>A palavra cumpre a regra A, mas não a regra B.</td></tr>
+        <tr><td><strong>Só B</strong> (círculo azul)</td><td>A palavra cumpre a regra B, mas não a regra A.</td></tr>
+        <tr><td><strong>Interseção</strong> (meio dos dois círculos)</td><td>A palavra cumpre as duas regras ao mesmo tempo.</td></tr>
+        <tr><td><strong>Nenhuma das regras</strong> (faixa abaixo)</td><td>A palavra não cumpre nenhuma das duas.</td></tr>
+      </tbody>
+    </table>
+    <p>Uma forma simples de pensar: cada regra é uma pergunta de sim ou não. Duas perguntas geram quatro combinações (sim e sim, sim e não, não e sim, não e não), e cada combinação corresponde a uma região.</p>
+
+    <h2>Um exemplo resolvido</h2>
+    <p>Imagine que as regras sorteadas sejam <strong>A: Animal</strong> e <strong>B: Voa</strong>, e que o banco tenha as palavras PATO, PINGUIM, AVIÃO, GATO, FOGUETE e CADEIRA.</p>
+    <svg class="venn-svg" viewBox="0 0 520 400" role="img" aria-label="Exemplo resolvido com as regras Animal e Voa">
+      <circle cx="190" cy="185" r="140" fill="rgba(255,71,87,.55)"/>
+      <circle cx="330" cy="185" r="140" fill="rgba(30,144,255,.55)" style="mix-blend-mode:screen"/>
+      <text x="120" y="72" text-anchor="middle" class="r">A: Animal</text>
+      <text x="400" y="72" text-anchor="middle" class="r">B: Voa</text>
+      <text x="112" y="174" text-anchor="middle" class="w">PINGUIM</text>
+      <text x="112" y="196" text-anchor="middle" class="w">GATO</text>
+      <text x="260" y="185" text-anchor="middle" class="w">PATO</text>
+      <text x="408" y="174" text-anchor="middle" class="w">AVIÃO</text>
+      <text x="408" y="196" text-anchor="middle" class="w">FOGUETE</text>
+      <rect x="10" y="338" width="500" height="54" rx="10" fill="rgba(255,255,255,.08)" stroke="#747d8c"/>
+      <text x="22" y="356" class="n">Nenhuma das regras</text>
+      <text x="260" y="379" text-anchor="middle" class="w">CADEIRA</text>
+    </svg>
+    <ul>
+      <li><strong>PATO</strong> é um animal e voa: vai para a <strong>interseção</strong>.</li>
+      <li><strong>PINGUIM</strong> é um animal e tem asas, mas não voa. Por isso fica em <strong>só A</strong>. Essa é uma pegadinha clássica: ter asas não é o mesmo que voar.</li>
+      <li><strong>GATO</strong> é animal e não voa: <strong>só A</strong>.</li>
+      <li><strong>AVIÃO</strong> e <strong>FOGUETE</strong> voam, mas não são animais: <strong>só B</strong>.</li>
+      <li><strong>CADEIRA</strong> não é animal e não voa: <strong>nenhuma das regras</strong>.</li>
+    </ul>
+
+    <h2>Como mover as palavras</h2>
+    <p>No computador, <strong>arraste</strong> a palavra do banco até a região desejada. No celular, você também pode <strong>tocar</strong> na palavra para selecioná-la e depois tocar na região. Quando a palavra é colocada no lugar certo, ela vira um número dentro do diagrama, para não poluir a tela; quando está no lugar errado, você perde uma vida e a palavra continua no banco, esperando outra tentativa.</p>
+
+    <h2>Vidas, pontos, dicas e ofensiva</h2>
+    <ul>
+      <li><strong>Vidas:</strong> você começa com 3. Cada palavra colocada na região errada custa uma vida. Sem vidas, a partida acaba, mas você tem direito a uma segunda chance por partida, que devolve 3 vidas sem perder o progresso.</li>
+      <li><strong>Pontos:</strong> cada acerto vale 10 pontos (15 no modo hardcore). Terminar uma fase do modo clássico rende +50, concluir o desafio diário também rende +50 e vencer o hardcore semanal rende +100.</li>
+      <li><strong>Dica:</strong> o botão 💡 mostra onde fica uma das palavras restantes. Custa 5 pontos e pode ser usado uma vez por fase.</li>
+      <li><strong>Ofensiva 🔥:</strong> conta quantos acertos seguidos você fez. Um erro zera a ofensiva.</li>
+    </ul>
+
+    <h2>Os três modos de jogo</h2>
+    <h3>Modo clássico</h3>
+    <p>Fases infinitas, com regras e palavras sorteadas a cada nível. A dificuldade cresce aos poucos: as primeiras fases têm 8 palavras, depois 12 e, mais adiante, 16. É o modo para treinar e tentar bater o próprio recorde de nível.</p>
+    <h3>Desafio diário 📅</h3>
+    <p>Um único puzzle por dia, <strong>igual para todos os jogadores</strong>. Um novo desafio aparece à meia-noite, no horário do seu aparelho. Ao terminar, você pode compartilhar seu resultado em forma de grade, sem revelar a resposta, e comparar com amigos. Jogar todos os dias aumenta o seu <em>streak</em> diário; se ainda não jogou depois das 20h, o jogo avisa que a sequência está em risco. As soluções dos dias anteriores ficam no <a href="desafios/">arquivo de desafios</a>.</p>
+    <h3>Hardcore semanal 🔥</h3>
+    <p>O modo mais difícil: são <strong>três regras</strong> e um diagrama com três círculos, o que dá oito regiões possíveis. Além de distribuir as palavras, você precisa descobrir e digitar a <strong>palavra central</strong>, aquela que cumpre as três regras ao mesmo tempo. Um novo hardcore aparece toda segunda-feira.</p>
+
+    <h2>Instale como aplicativo</h2>
+    <p>O NEXO é um <em>Progressive Web App</em>: dá para instalar no celular ou no computador e jogar até sem internet depois da primeira visita. No Android (Chrome), use o menu ⋮ e escolha “Instalar aplicativo” ou “Adicionar à tela inicial”. No iPhone (Safari), toque em Compartilhar e depois em “Adicionar à Tela de Início”. Seu progresso fica salvo no próprio aparelho.</p>
+
+    <h2>Perguntas frequentes</h2>
+    <details>
+      <summary>Preciso criar conta ou fazer login?</summary>
+      <p>Não. O NEXO é gratuito e funciona sem cadastro. Seu progresso fica guardado no armazenamento local do navegador.</p>
+    </details>
+    <details>
+      <summary>Mudei de celular. Consigo recuperar meu progresso?</summary>
+      <p>Ainda não. Como não existe servidor nem conta, o progresso fica só no aparelho onde você jogou. Limpar os dados do navegador também apaga o progresso.</p>
+    </details>
+    <details>
+      <summary>Discordo da posição de uma palavra. E agora?</summary>
+      <p>Algumas palavras têm mais de um sentido. O NEXO considera o sentido mais comum e, quando há ambiguidade, especifica entre parênteses, como em “TÊNIS (ESPORTE)”. Se mesmo assim achar que há um erro, <a href="contato.html">mande uma mensagem</a>: o banco de palavras é revisado com base nessas sugestões.</p>
+    </details>
+    <details>
+      <summary>O desafio diário é o mesmo no mundo todo?</summary>
+      <p>Sim, as regras e as palavras de cada data são as mesmas para todos. A troca acontece à meia-noite no fuso horário de cada aparelho.</p>
+    </details>
+    <details>
+      <summary>Existe limite de partidas?</summary>
+      <p>No modo clássico, não: jogue quantas fases quiser. O desafio diário e o hardcore semanal podem ser concluídos uma vez por dia e por semana, respectivamente.</p>
+    </details>
+
+    <p style="text-align:center;margin-top:30px"><a class="cta-jogar" href="index.html">Jogar agora</a></p>
+    <p>Quer melhorar seus resultados? Leia as <a href="estrategias.html">estratégias para o NEXO</a> ou entenda a teoria em <a href="diagrama-de-venn.html">o que é um diagrama de Venn</a>.</p>
+  </main>
+  <footer>
+    <p>NEXO · Desafio de raciocínio lógico</p>
+    <nav class="rodape-links" aria-label="Links institucionais">
+      <a href="como-jogar.html">Como jogar</a>
+      <a href="estrategias.html">Estratégias</a>
+      <a href="diagrama-de-venn.html">Diagrama de Venn</a>
+      <a href="desafios/">Desafios anteriores</a>
+      <a href="sobre.html">Sobre</a>
+      <a href="contato.html">Contato</a>
+      <a href="privacidade.html">Privacidade</a>
+      <a href="termos.html">Termos</a>
+    </nav>
+  </footer>
+</body>
+</html>
