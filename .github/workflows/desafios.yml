@@ -1,0 +1,37 @@
+name: Publicar desafio do dia anterior
+
+# Roda todo dia às 00:15 de Brasília (03:15 UTC) e publica a página
+# do desafio de ontem em /desafios/. Também pode ser disparado à mão
+# pela aba "Actions" do GitHub.
+on:
+  schedule:
+    - cron: "15 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Gerar páginas
+        run: node ferramentas/gerar-desafios.mjs
+
+      - name: Salvar no repositório
+        run: |
+          git config user.name "nexo-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add desafios sitemap.xml
+          if git diff --cached --quiet; then
+            echo "Nada novo para publicar."
+          else
+            git commit -m "Arquivo: desafio de $(TZ=America/Sao_Paulo date -d yesterday +%d/%m/%Y)"
+            git push
+          fi
